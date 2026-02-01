@@ -1,0 +1,12 @@
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/bin/Debug/net10.0/MyCreativeLibrary.deps.json
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/bin/Debug/net10.0/MyCreativeLibrary.dll
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/bin/Debug/net10.0/MyCreativeLibrary.pdb
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.AssemblyInfoInputs.cache
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.AssemblyInfo.cs
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.csproj.CoreCompileInputs.cache
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.sourcelink.json
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.dll
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/refint/MyCreativeLibrary.dll
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/MyCreativeLibrary.pdb
+/Users/sam/VSC/MyAIProject/MyCreativeLibrary/obj/Debug/net10.0/ref/MyCreativeLibrary.dll

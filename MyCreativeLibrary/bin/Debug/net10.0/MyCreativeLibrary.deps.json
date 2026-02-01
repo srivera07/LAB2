@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MyCreativeLibrary/1.0.0": {
+        "runtime": {
+          "MyCreativeLibrary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyCreativeLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
